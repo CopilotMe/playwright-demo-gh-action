@@ -35,4 +35,5 @@ jobs:
         uses: CopilotMe/fixsense-action@v1.0.0
         if: always()
         with:
-          junit-path: 'test-results/junit.xml'
+          api-key: ${{ secrets.FIXSENSE_API_KEY }}
+          results-path: 'test-results/'
